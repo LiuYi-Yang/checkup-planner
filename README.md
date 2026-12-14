@@ -20,27 +20,21 @@
 
 首次发起后，助手会主动要求提供：清单对象、年龄性别、最新报告、当前症状、疾病和用药、家族史、相关暴露，以及适用时的月经或生育情况。**报告里已有的信息不用重复填，不知道可以写“不知道”。**
 
-## 在 WorkBuddy 中使用
+## 在 WorkBuddy 安装（不需要自己创建技能）
 
-本仓库根目录就是技能目录，包含`SKILL.md`和`references/`，并已按WorkBuddy官方要求填写中文、英文元数据。
+1. 点击[下载GitHub自动生成的技能包](https://github.com/LiuYi-Yang/checkup-planner/archive/refs/heads/main.zip)；
+2. 打开WorkBuddy，进入**【专家·技能·连接器】→【技能】→【添加技能】→【上传技能】**；
+3. 选择刚下载的压缩包，WorkBuddy会自动导入并完成配置；
+4. 在【已安装】中确认出现“体检清单助手”，然后直接说“帮我看看体检报告”。
 
-官方文档目前明确的入口是：**【专家·技能·连接器】→【技能】→【技能市场】→【添加技能】**。官方同时提供【创建技能】流程。
+本仓库根目录就是技能目录，包含`SKILL.md`和`references/`，并已按WorkBuddy官方要求填写中文、英文元数据。下载包由GitHub自动生成，发布者不需要另外保存或发送zip文件。
 
-可以在【添加技能】→【创建技能】的对话中发送：
-
-```text
-请根据这个公开GitHub仓库创建技能，保留SKILL.md中的规则和references目录下的参考资料：
-https://github.com/LiuYi-Yang/checkup-planner
-```
-
-如果你的WorkBuddy版本另有【导入技能】入口，请选择本仓库的技能目录；导入后确认能读取`SKILL.md`和`references/`下的文件。
-
-**注意：本仓库是公开源码地址，不是WorkBuddy技能市场的上架页面。不同客户端版本的导入入口可能不同，不能把“粘贴GitHub地址”当作所有版本都支持的一键安装。**官方市场发布需要另外完成开放平台入驻、资质认证和审核。
+**注意：对话自动安装只适用于技能市场中的已上架技能。本仓库目前尚未上架，不能只发送GitHub地址就让WorkBuddy自动安装；请使用上述【上传技能】方式。**若以后上架技能市场，朋友即可在市场卡片上直接安装。
 
 官方资料：
 
-- [WorkBuddy技能结构与创建入口](https://open.workbuddy.cn/docs/skill)
-- [WorkBuddy开放平台入驻与审核流程](https://open.workbuddy.cn/docs/what-is-open-platform)
+- [WorkBuddy技能安装、上传与创建的区别](https://www.codebuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)
+- [WorkBuddy技能结构](https://open.workbuddy.cn/docs/skill)
 
 ## 仓库内容
 
